@@ -1,0 +1,3 @@
+ID;Employé;Email;Équipe;Type de congé;Date début;Date fin;Jours ouvrables;Statut;Motif;Valideur;Date décision;Commentaire
+2;Rayen Admin;rayen.admin@example.com;Équipe Développement;Congés payés;2026-12-15;2026-12-17;3;SOUMISE;Deuxième demande de test;;;
+1;Rayen Admin;rayen.admin@example.com;Équipe Développement;Congés payés;2026-12-01;2026-12-03;3;SOUMISE;Congé annuel de test;;;
